@@ -1,0 +1,11 @@
+# python
+.venv
+__pycache__
+*.egg-info
+
+# tools
+.ruff_cache
+.ipynb_checkpoints
+
+# project
+.env
