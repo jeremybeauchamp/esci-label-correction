@@ -8,6 +8,8 @@ All setup instruction are for Linux.
 
 ## Local Setup
 
+### Dependencies
+
 To install the project dependencies, run `uv sync`.
 
 If `uv` is not installed, you installed the dependencies with the following commands:
@@ -15,9 +17,21 @@ If `uv` is not installed, you installed the dependencies with the following comm
 - `source .venv/bin/activate`
 - `pip install .`
 
-The compressed version of the dataset is in the `/data` directory. This can be decompressed with `gunzip ./data/dataset.csv.gz`.
+### Dataset
+
+The compressed version of the dataset is in the `/data` directory. This needs to be decompressed with `gunzip ./data/dataset.csv.gz`.
 
 The full ESCI dataset is only required if building this dataset from scratch. There is a Python script `/scripts/build_dataset.py` that was used to build the subset of the ESCI dataset used in this exercise.
+
+### Environment
+
+To be able to access the OpenAI models used, you need to add a valid OpenAI API Key to a .env file (or environment variable). The variable should be called OPENAI_API_KEY.
+
+An example `.env` file may look like:
+
+```
+OPENAI_API_KEY="my-super-secret-key"
+```
 
 ## Running The Code
 
